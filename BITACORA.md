@@ -67,19 +67,37 @@ Investigación de alternativas: Buscamos bibliotecas compatibles con el esp.
 
 Selección de biblioteca: Optamos por la librería ESP GRBL, que está orientada a impresoras 3D y podemos reciclar funciones para el proyecto y ademas esta diseñada ya para el ESP32 sin cambiar nada https://github.com/bdring/Grbl_Esp32.
 
-Esta semana
+Semana del 26/10
 
-Implementación de la nueva librería: Comenzamos a trabajar con ESP GRBL como base.
+- **Implementación de la nueva librería**: Comenzamos a trabajar con ESP GRBL como base.
 
-Integración del sistema: Primer boceto del codigo ya funcional, integramos la interfaz que teniamos con la biblioteca y fuimos probando con Claude hasta llegar a que ya dibuje la imagen.
+- **Integración del sistema**: Primer boceto del codigo ya funcional, integramos la interfaz que teniamos con la biblioteca y fuimos probando con Claude hasta llegar a que ya dibuje la imagen.
 
-Primera prueba funcional de trazado: Llegamos a un programa que dibuja algo bastante similar a la imagen ingresada, usando figuras muy simples.
+- **Primera prueba funcional de trazado**: Llegamos a un programa que dibuja algo bastante similar a la imagen ingresada, usando figuras muy simples.
 
-Probamos dos alternativas para adaptar las dimensiones: hacer que el programa achique la imagen vs. limitar el tamaño máximo de la imagen que puede ingresar el usuario.
+- Probamos dos alternativas para adaptar las dimensiones: hacer que el programa achique la imagen vs. limitar el tamaño máximo de la imagen que puede ingresar el usuario.
 
-Por ahora elegimos limitar el tamaño de entrada porque sino se tenia que achicar demasiado la imagen, se rompia mucho y nos parecio mejor limitar el tamaño de la imagen ingresada , así se adapta mejor con límites físicos del plotter.
+    Por ahora elegimos limitar el tamaño de entrada porque sino se tenia que achicar demasiado la imagen, se rompia mucho y nos parecio mejor limitar el tamaño de la imagen ingresada, así se adapta mejor con límites físicos del plotter.
 
-Identificación de pendientes y optimizaciones:
+-** Identificación de pendientes y optimizaciones**:
+     Falta ajustar algunas cosas y calibrar porque todavía tiene poca precisión, necesitamos empezar a modificar el código para ir optimizándolo.
 
-Falta ajustar algunas cosas y calibrar porque todavía tiene poca precisión, necesitamos empezar a modificar el código para ir optimizándolo.
+Semana del 2/11 
+**Revisión de código
+Muestra presencial del 5/11**
+
+Semana del 9/11
+- **Diseño y planificación del circuito perforado**
+
+Se comenzó con la distribución de los componentes sobre el circuito perforado, evaluando las conexiones necesarias para integrar el ESP32 con los drivers de los motores. Durante esta etapa se realizaron las primeras soldaduras, correspondientes a las conexiones de alimentación de 5 V y GND, quedando pendiente completar las conexiones de comunicación con los drivers. 
+
+- Además, se compraron los capacitores destinados a evaluar posibles soluciones a los problemas eléctricos del microcontrolador.
+
+Semana del 16/11
+- **Finalización y verificación del circuito perforado**
+
+Se completaron las soldaduras de los zócalos y las conexiones con los drivers. Tuvimos que rediseñar y reorganizar la distribución de la alimentación. 
+Se verificaron las soldaduras y las conexiones.
+
+Queda pendiente realizar pruebas con los capacitores para intentar mitigar los brownouts del ESP32.
 

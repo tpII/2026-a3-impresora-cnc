@@ -101,3 +101,13 @@ Se verificaron las soldaduras y las conexiones.
 
 Queda pendiente realizar pruebas con los capacitores para intentar mitigar los brownouts del ESP32.
 
+Semana del 24/11
+- **Finalización del circuito y montaje en la base**
+
+Se terminó de soldar el circuito, incorporando dos slots en paralelo entre VCC y GND para colocar los capacitores. Uno se ubicó cerca de la bornera de entrada  de la alimentación externa (correspondiente al electrolítico, donde probamos entre el de 1K y el de 470uF) y el otro cercano a la entrada de alimentación lógica del ESP32. Esta disposición permite el intercambio durante las pruebas entre los distintos valores de capacitancia.
+
+Se desarrolló un código de prueba para exigir al máximo la alimentación, forzando el funcionamiento los tres motores simultáneamente, emulando el máximo de consumo eléctrico (en funcionamiento normal, sin atascos) del circuito, con el objetivo de evaluar la estabilización de la alimentación por los capacitores y evitar los reinicios del ESP32 ante estos picos de consumo. Además, se realizaron algunas revisiones del código general del proyecto.
+
+Por otro lado, se realizó el montaje del conjunto sobre la base de madera. Queda pendiente fijar los drivers y terminar de organizar el cableado para evitar que los cables atasquen los mecanismos (resta definir cómo sujetar los cables a la base de manera que puedan retirarse fácilmente, sin dañarlos).
+
+Finalmente, quedan pendientes algunos ajustes y la documentación del código, así como terminar de calibrar la precisión del dibujo y definir qué nivel de detalle conviene utilizar para las imágenes.

@@ -79,7 +79,7 @@ Semana del 26/10
 
     Por ahora elegimos limitar el tamaño de entrada porque sino se tenia que achicar demasiado la imagen, se rompia mucho y nos parecio mejor limitar el tamaño de la imagen ingresada, así se adapta mejor con límites físicos del plotter.
 
--** Identificación de pendientes y optimizaciones**:
+-**Identificación de pendientes y optimizaciones**:
      Falta ajustar algunas cosas y calibrar porque todavía tiene poca precisión, necesitamos empezar a modificar el código para ir optimizándolo.
 
 Semana del 2/11 

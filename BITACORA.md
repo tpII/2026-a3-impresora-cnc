@@ -101,7 +101,7 @@ Se verificaron las soldaduras y las conexiones.
 
 Queda pendiente realizar pruebas con los capacitores para intentar mitigar los brownouts del ESP32.
 
-Semana del 24/11
+Semana del 23/11
 - **Finalización del circuito y montaje en la base**
 
 Se terminó de soldar el circuito, incorporando dos slots en paralelo entre VCC y GND para colocar los capacitores. Uno se ubicó cerca de la bornera de entrada  de la alimentación externa (correspondiente al electrolítico, donde probamos entre el de 1K y el de 470uF) y el otro cercano a la entrada de alimentación lógica del ESP32. Esta disposición permite el intercambio durante las pruebas entre los distintos valores de capacitancia.
@@ -111,3 +111,14 @@ Se desarrolló un código de prueba para exigir al máximo la alimentación, for
 Por otro lado, se realizó el montaje del conjunto sobre la base de madera. Queda pendiente fijar los drivers y terminar de organizar el cableado para evitar que los cables atasquen los mecanismos (resta definir cómo sujetar los cables a la base de manera que puedan retirarse fácilmente, sin dañarlos).
 
 Finalmente, quedan pendientes algunos ajustes y la documentación del código, así como terminar de calibrar la precisión del dibujo y definir qué nivel de detalle conviene utilizar para las imágenes.
+
+Semana del 30/11
+-**Montaje final, ajustes y pruebas de funcionamiento**
+
+Se completó el montaje del conjunto sobre la base de madera, incluyendo los ajustes de posicionamiento de los componentes y la ubicación de la hoja de dibujo. También se terminó de organizar el cableado, buscando evitar interferencias con los mecanismos durante el movimiento.
+
+Se realizaron distintas pruebas de dibujo, incluyendo imágenes más complejas, para evaluar la precisión del sistema y el nivel de detalle que puede reproducir. A partir de estas pruebas se realizaron ajustes en el posicionamiento y funcionamiento general del equipo.
+
+El jueves 3 se realizó la última muestra del proyecto en funcionamiento con el objetivo de despejar las dudas restantes y verificar los aspectos finales del trabajo.
+
+Por último, se trabajó en la documentación del proyecto y en la elaboración del informe final, integrando los detalles del montaje, las pruebas realizadas y los resultados obtenidos.
